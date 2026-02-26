@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZCIT_ADM_22EC057",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZCIT_ADM_22EC057",
+  "sapObjectType": "ZCIT_ADM_22EC057",
+  "rootNode": true
+}

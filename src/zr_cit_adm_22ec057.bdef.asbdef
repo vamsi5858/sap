@@ -1,0 +1,60 @@
+managed implementation in class ZBP_R_CIT_ADM_22EC057 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_CIT_ADM_22EC057 alias ZrCitAdm22ec057
+persistent table ZCIT_ADM_22EC057
+extensible
+draft table ZCT_ADM_22C057_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   StudentID;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   StudentID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZCIT_ADM_22EC057 corresponding extensible
+  {
+    StudentID = STUDENT_ID;
+    FirstName = FIRST_NAME;
+    LastName = LAST_NAME;
+    Gender = GENDER;
+    DateOfBirth = DATE_OF_BIRTH;
+    Age = AGE;
+    FatherName = FATHER_NAME;
+    MotherName = MOTHER_NAME;
+    Department = DEPARTMENT;
+    Semester = SEMESTER;
+    AdmissionDate = ADMISSION_DATE;
+    EmailID = EMAIL_ID;
+    MobileNumber = MOBILE_NUMBER;
+    Address = ADDRESS;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

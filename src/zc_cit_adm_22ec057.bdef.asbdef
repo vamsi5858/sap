@@ -1,0 +1,20 @@
+projection implementation in class ZBP_C_CIT_ADM_22EC057 unique;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+define behavior for ZC_CIT_ADM_22EC057 alias ZcCitAdm22ec057
+extensible
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+}

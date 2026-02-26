@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_CIT_ADM_22EC057'
+@MappingRole: true
+define role ZC_CIT_ADM_22EC057 {
+  grant select on ZC_CIT_ADM_22EC057
+  where INHERITING CONDITIONS FROM ENTITY ZR_CIT_ADM_22EC057 REPLACING { ROOT WITH _BaseEntity };
+}
